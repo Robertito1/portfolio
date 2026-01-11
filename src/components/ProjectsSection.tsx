@@ -1,7 +1,15 @@
-import { ExternalLink, Github, Layers, Brain, Award } from 'lucide-react';
+import { ExternalLink, Github, Layers, Brain, Award, Database } from 'lucide-react';
 
 const ProjectsSection = () => {
   const projects = [
+    {
+      title: 'Text-to-SQL AI Assistant',
+      description: 'Natural language to SQL query assistant using RAG architecture with Groq LLM, Cohere embeddings, and conversation memory for follow-up questions.',
+      tech: ['React', 'FastAPI', 'LangChain', 'PostgreSQL', 'Tailwind CSS'],
+      icon: Database,
+      github: 'https://github.com/Robertito1/text-to-sql-AI',
+      site: 'https://text-to-sql-ai.netlify.app/',
+    },
     {
       title: 'Income-Insight',
       description: 'Responsive finance management web app for entrepreneurs featuring data visualization with React-Chart.',
